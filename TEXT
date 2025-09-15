@@ -1,0 +1,24 @@
+<div class="1-carobka">
+        <h2>ITEMS</h2>
+        <h3>1x<b>Cappucino $6.00</b></h3>
+        <p>Light Foam</p>
+        <hr />
+        <h3>1x<b>Cappucino $7.90</b></h3>
+        <p>Almond Milk<br />Double Espresso Shot</p>
+        <hr />
+        <h3>1x<b>Croissant $5.37</b></h3>
+        <p>Butter</p>
+      </div>
+      <div class="2-carobka">
+        <h2>NAME</h2>
+        <imput />
+        <p>Name for order</p>
+        <input />
+        <div class="3-carobka">
+          <h2>PAYMENT</h2>
+          <input />
+          <p>Card number</p>
+          <imput /> <imput />
+          <p>CCV number</p>
+          <imput />
+        </div>
